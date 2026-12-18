@@ -1,4 +1,4 @@
-# apm-modules
+# apm-modules-public
 
 複数のリポジトリで使う APM モジュールです。
 
@@ -8,12 +8,12 @@
 ## 取り込み方
 
 ```sh
-apm install https://github.com/di-molto-mitaka/apm-modules/tree/common-v0.0.1/common
-apm install --target codex https://github.com/di-molto-mitaka/apm-modules/tree/codex-v0.0.1/codex
+apm install https://github.com/di-molto-mitaka/apm-modules-public/tree/common-v0.0.1/common
+apm install --target codex https://github.com/di-molto-mitaka/apm-modules-public/tree/codex-v0.0.1/codex
 apm compile --target codex
 ```
 
-Codex を使わない場合は `common/` のみで構いません。非公開リポジトリのため、導入する環境には読み取り権限が必要です。利用側の apm.yml とロックファイルで参照先を固定します。
+Codex を使わない場合は `common/` のみで構いません。配布元は公開リポジトリなので、読み取り権限の追加設定は不要です。利用側の apm.yml とロックファイルで参照先を固定します。
 
 ## リリース
 
