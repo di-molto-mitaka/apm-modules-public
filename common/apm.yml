@@ -1,5 +1,5 @@
 name: common
-version: 0.1.0
+version: 0.0.1
 description: Shared Git and pull request conventions for coding agents
 author: di-molto-mitaka
 includes: auto
