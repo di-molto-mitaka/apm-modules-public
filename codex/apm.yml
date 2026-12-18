@@ -1,0 +1,7 @@
+name: codex
+version: 0.1.0
+description: Codex-specific repository workflow instructions
+author: di-molto-mitaka
+includes: auto
+targets:
+  - codex
